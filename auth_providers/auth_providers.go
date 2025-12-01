@@ -8,7 +8,7 @@ import (
 
 	"github.com/valyala/fasthttp"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type TokenAuthProvider struct {

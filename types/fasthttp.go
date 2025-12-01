@@ -5,7 +5,7 @@ import (
 	"github.com/valyala/fasthttp"
 	"net/http"
 
-	"github.com/saiset-co/sai-service/utils"
+	"github.com/KiraCore/sai-service/utils"
 )
 
 var jsonHeaderBytes = []byte("application/json")
