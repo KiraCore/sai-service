@@ -8,7 +8,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/saiset-co/sai-service/service"
+	"github.com/KiraCore/sai-service/service"
 )
 
 type Request struct {
