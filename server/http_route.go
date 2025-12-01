@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"time"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 const maxMiddlewareSliceSize = 100

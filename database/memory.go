@@ -10,7 +10,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type MemoryDB struct {

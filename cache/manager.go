@@ -8,7 +8,7 @@ import (
 	"go.uber.org/zap"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type State int32

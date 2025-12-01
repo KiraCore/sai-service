@@ -10,7 +10,7 @@ import (
 	"github.com/ostafen/clover"
 	"go.uber.org/zap"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type CloverDB struct {

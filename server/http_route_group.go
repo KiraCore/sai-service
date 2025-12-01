@@ -3,7 +3,7 @@ package server
 import (
 	"time"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type GroupBuilder struct {
