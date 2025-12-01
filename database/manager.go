@@ -6,7 +6,7 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type State int32

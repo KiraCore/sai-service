@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/saiset-co/sai-service/types"
-	"github.com/saiset-co/sai-service/utils"
+	"github.com/KiraCore/sai-service/types"
+	"github.com/KiraCore/sai-service/utils"
 )
 
 type CacheMiddleware struct {
