@@ -10,8 +10,8 @@ import (
 	"go.uber.org/zap"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/saiset-co/sai-service/types"
-	"github.com/saiset-co/sai-service/utils"
+	"github.com/KiraCore/sai-service/types"
+	"github.com/KiraCore/sai-service/utils"
 )
 
 type MemoryState int32

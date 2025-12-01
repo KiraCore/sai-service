@@ -5,9 +5,9 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/saiset-co/sai-service/auth_providers"
-	"github.com/saiset-co/sai-service/types"
-	"github.com/saiset-co/sai-service/utils"
+	"github.com/KiraCore/sai-service/auth_providers"
+	"github.com/KiraCore/sai-service/types"
+	"github.com/KiraCore/sai-service/utils"
 )
 
 var (

@@ -8,8 +8,8 @@ import (
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 
-	"github.com/saiset-co/sai-service/types"
-	"github.com/saiset-co/sai-service/utils"
+	"github.com/KiraCore/sai-service/types"
+	"github.com/KiraCore/sai-service/utils"
 )
 
 type ZapLoggerConfig struct {

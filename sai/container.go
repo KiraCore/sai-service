@@ -3,11 +3,11 @@ package sai
 import (
 	"sync/atomic"
 
-	"github.com/saiset-co/sai-service/action"
-	"github.com/saiset-co/sai-service/cache"
-	"github.com/saiset-co/sai-service/logger"
-	"github.com/saiset-co/sai-service/metrics"
-	"github.com/saiset-co/sai-service/types"
+	"github.com/KiraCore/sai-service/action"
+	"github.com/KiraCore/sai-service/cache"
+	"github.com/KiraCore/sai-service/logger"
+	"github.com/KiraCore/sai-service/metrics"
+	"github.com/KiraCore/sai-service/types"
 )
 
 type Container struct {
