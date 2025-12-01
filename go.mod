@@ -1,4 +1,4 @@
-module github.com/saiset-co/sai-service
+module github.com/KiraCore/sai-service
 
 go 1.24.2
 
